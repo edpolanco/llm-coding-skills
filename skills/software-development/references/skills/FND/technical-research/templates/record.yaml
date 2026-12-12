@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-FND-014
+record_type: research_findings
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- question: null
+  source_version: null
+  source_url: null
+  claim: null
+  comparison: null
+  uncertainty: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

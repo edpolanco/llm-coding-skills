@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-ARC-004
+record_type: interface_architecture
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- interface: null
+  producer: null
+  consumer: null
+  pattern: null
+  auth_boundary: null
+  failure_policy: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

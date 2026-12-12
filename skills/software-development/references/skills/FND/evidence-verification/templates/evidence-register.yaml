@@ -1,0 +1,44 @@
+schema_version: 0.1.0
+skill_id: SK-FND-002
+invocation_id: null
+profile: null
+scope:
+  artifact: null
+  revision: null
+  worktree_identity: null
+  environment: null
+  configuration_identity: null
+claims:
+- id: CL-001
+  statement: null
+  criterion: null
+  scope: null
+  mandatory: true
+  disposition: UNVERIFIED
+  evidence_ids: []
+  reason: null
+evidence:
+- id: E-001
+  source: null
+  producer: null
+  locator: null
+  artifact_identity: null
+  environment: null
+  observed_at: null
+  method: null
+  actual_outcome: null
+  freshness: UNKNOWN
+  freshness_reason: null
+  redactions: []
+checks:
+- id: EV-C01
+  status: NOT_RUN
+  evidence_ids: []
+  reason: null
+conflicts: []
+invalidations: []
+blockers: []
+approvals: []
+side_effects: []
+gate_contributions: []
+next_action: null

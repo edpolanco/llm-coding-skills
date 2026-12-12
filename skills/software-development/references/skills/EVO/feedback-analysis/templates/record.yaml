@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-EVO-004
+record_type: prioritized_findings
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- theme: null
+  source_refs: null
+  sample_count: null
+  journey: null
+  impact: null
+  confidence: null
+  next_step: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

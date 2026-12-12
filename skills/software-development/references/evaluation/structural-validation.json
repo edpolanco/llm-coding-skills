@@ -1,0 +1,1288 @@
+{
+  "skill_count": 91,
+  "new_skills": 79,
+  "prior_skills_preserved": 12,
+  "structural_checks": 819,
+  "passed": 819,
+  "failures": [],
+  "dependency_order": "pass",
+  "behavioral_cases": 730,
+  "new_behavioral_cases": 632,
+  "behavioral_executions": 0,
+  "details": [
+    {
+      "id": "SK-FND-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-008",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-009",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-010",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-011",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-012",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-013",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-FND-014",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-PLN-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-PLN-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-PLN-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-PLN-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-PLN-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-REQ-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-REQ-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-REQ-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-REQ-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-REQ-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-008",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-008",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-008",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-009",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-010",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-011",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-008",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-009",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-007",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-008",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-002",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-003",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-004",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-005",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-006",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-PLN-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-REQ-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ARC-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DSN-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-IMP-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-TST-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-DEP-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-OPS-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-EVO-900",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    },
+    {
+      "id": "SK-ORC-001",
+      "checks": {
+        "identity": true,
+        "description": true,
+        "catalog_class_and_stage": true,
+        "dependencies": true,
+        "dependency_resolution": true,
+        "sections": true,
+        "local_links": true,
+        "unique_cases": true,
+        "yaml_parse": true
+      }
+    }
+  ]
+}

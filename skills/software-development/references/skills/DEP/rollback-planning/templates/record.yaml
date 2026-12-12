@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DEP-007
+record_type: rollback_plan
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- trigger: null
+  known_good_version: null
+  step: null
+  data_compatibility: null
+  verification: null
+  owner: null
+  recovery_time: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

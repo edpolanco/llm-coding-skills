@@ -1,0 +1,14 @@
+interface:
+  display_name: Software Architecture Patterns
+  short_description: Choose system structures with clear tradeoffs
+  default_prompt: Use $software-architecture-patterns to compare architecture options
+    for this system.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

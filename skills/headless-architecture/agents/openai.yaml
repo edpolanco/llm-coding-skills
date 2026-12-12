@@ -1,0 +1,14 @@
+interface:
+  display_name: Headless Architecture
+  short_description: Design API-first software with independent clients and backends.
+  default_prompt: Design a headless architecture for this software, including boundaries,
+    APIs, security, operations, and tradeoffs.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

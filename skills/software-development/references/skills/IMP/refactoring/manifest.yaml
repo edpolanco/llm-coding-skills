@@ -1,0 +1,63 @@
+schema_version: 0.1.0
+id: SK-IMP-005
+name: refactoring
+description: Improve structure while preserving specified behavior. Use for refactoring
+  within an authorized software development increment; not a grant of access or approval.
+version: 0.1.0
+status: draft
+class: specialized
+owner: Skill library maintainer
+framework_version: 0.1.0
+stages:
+- S05
+gates:
+- G05
+profiles:
+- T1
+- T2
+- T3
+inputs:
+- name: task_context
+  type: record
+  required: true
+  validation: code scope, behavior contract, baseline tests; current scope, source
+    and authority.
+- name: dependency_records
+  type: list
+  required: true
+  validation: Applicable dependency outputs current and version-compatible.
+outputs:
+- name: verified_patch
+  type: record
+  required: true
+  acceptance: IMP-005-C01 through C04; actual deliverable referenced where applicable.
+- name: execution_record
+  type: record
+  required: true
+  acceptance: SKILL-SPEC-001 section 8
+dependencies:
+- id: SK-FND-007
+  version: 0.1.0
+  required: true
+- id: SK-FND-002
+  version: 0.1.0
+  required: true
+tools:
+- capability: authorized domain inspection and verification
+  required: false
+  side_effects: Determine command, target, writes, network, cost and data exposure
+    before invocation.
+authority:
+  scope: Authorized increment only; no implied production access.
+  prohibited:
+  - Fabricated evidence
+  - Unauthorized mutation or transfer
+  - Secret disclosure
+  - Discarding unrelated work
+  approval_triggers:
+  - Expanded scope
+  - Production or irreversible action
+  - Sensitive transfer
+  - Unexpected cost
+evaluations:
+- evaluations/cases.yaml

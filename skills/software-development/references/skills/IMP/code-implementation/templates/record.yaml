@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-IMP-003
+record_type: patch
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- file: null
+  change: null
+  requirement: null
+  test_command: null
+  result: null
+  diff_ref: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

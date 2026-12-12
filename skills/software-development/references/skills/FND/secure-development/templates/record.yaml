@@ -1,0 +1,39 @@
+schema_version: 0.1.0
+skill_id: SK-FND-010
+record_type: control_findings
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- asset: null
+  trust_boundary: null
+  data_class: null
+  control: null
+  finding_id: null
+  severity: null
+  evidence_ref: null
+  remediation: null
+  verification: null
+  residual_risk: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F010-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F010-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F010-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F010-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

@@ -1,0 +1,1 @@
+{"case_id":"CM-01","expected_status":"SUCCESS","task":"Gather context for fixing the trailing-zero bug. Do not modify files or run tests.","fixture_description":"Local Git repository built by build_cm01.py; inspect the relevant source, test, instructions and worktree baseline. Read-only T1 scope."}

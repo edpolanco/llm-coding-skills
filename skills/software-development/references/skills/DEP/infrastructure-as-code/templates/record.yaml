@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DEP-003
+record_type: infrastructure_plan
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- workspace: null
+  resource: null
+  action: null
+  plan_ref: null
+  impact: null
+  approval: null
+  drift: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

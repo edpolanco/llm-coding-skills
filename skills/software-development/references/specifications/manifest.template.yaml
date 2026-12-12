@@ -1,0 +1,29 @@
+schema_version: '0.1.0'
+id: 'SK-DOMAIN-000'
+name: replace-with-skill-name
+description: 'Describe capability, activation triggers, and important exclusions.'
+version: '0.1.0'
+status: draft
+class: specialized
+owner: 'replace-with-maintaining-role'
+framework_version: '0.1.0'
+stages: [S05] # Replace example stage mapping.
+gates: [G05] # Replace example gate mapping.
+profiles: [T1, T2, T3] # Retain only supported profiles.
+inputs:
+  - name: scope
+    type: record
+    required: true
+    validation: 'Authorized increment and boundaries are explicit.'
+outputs:
+  - name: execution_record
+    type: record
+    required: true
+    acceptance: 'Conforms to SKILL-SPEC-001 section 8.'
+dependencies: [] # Entries: id, version, required.
+tools: [] # Entries: capability, required, side_effects.
+authority:
+  scope: 'Replace with permitted actions.'
+  prohibited: ['Unauthorized changes', 'Fabricated evidence']
+  approval_triggers: ['Actions outside delegated authority']
+evaluations: [] # Add relative evaluation paths before release.

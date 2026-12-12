@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-PLN-005
+record_type: delivery_plan
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- milestone: null
+  predecessor: null
+  owner: null
+  effort_range: null
+  exit_criterion: null
+  replan_trigger: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

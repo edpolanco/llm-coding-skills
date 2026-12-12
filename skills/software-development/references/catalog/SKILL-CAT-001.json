@@ -1,0 +1,2144 @@
+{
+  "catalog_id": "SKILL-CAT-001",
+  "version": "0.1.0",
+  "status": "draft",
+  "framework_version": "0.1.0",
+  "skill_spec_version": "0.1.0",
+  "skills": [
+    {
+      "id": "SK-FND-001",
+      "name": "context-management",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Resolve task, repository policies and scope",
+      "output": "context record",
+      "required_dependencies": [],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-002",
+      "name": "evidence-verification",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Check provenance, freshness and actual outcomes",
+      "output": "evidence register",
+      "required_dependencies": [],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-003",
+      "name": "authority-and-safety",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Identify permissions, trust boundaries and approval triggers",
+      "output": "authority record",
+      "required_dependencies": [],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-004",
+      "name": "risk-assessment",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Classify impact and select tailoring profile",
+      "output": "risk register",
+      "required_dependencies": [
+        "SK-FND-001",
+        "SK-FND-003"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-005",
+      "name": "artifact-traceability",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Link versioned requirements, decisions, changes and checks",
+      "output": "traceability record",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-006",
+      "name": "tool-execution",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Inspect and safely invoke tools",
+      "output": "command and outcome log",
+      "required_dependencies": [
+        "SK-FND-003"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-007",
+      "name": "version-control",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Inspect diffs and preserve unrelated edits",
+      "output": "change baseline",
+      "required_dependencies": [
+        "SK-FND-003",
+        "SK-FND-006"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-008",
+      "name": "documentation",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Produce and validate engineering documentation",
+      "output": "reviewed artifact",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-009",
+      "name": "quality-gate-evaluation",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Assess all applicable gate criteria and dispositions",
+      "output": "gate record",
+      "required_dependencies": [
+        "SK-FND-002",
+        "SK-FND-003",
+        "SK-FND-005"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-010",
+      "name": "secure-development",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Apply security, privacy and secret-handling controls",
+      "output": "control findings",
+      "required_dependencies": [
+        "SK-FND-003",
+        "SK-FND-004"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-011",
+      "name": "configuration-management",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Track environment and artifact versions",
+      "output": "configuration baseline",
+      "required_dependencies": [
+        "SK-FND-006",
+        "SK-FND-007"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-012",
+      "name": "change-control",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Assess scope changes and invalidate stale evidence",
+      "output": "change record",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-005"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-013",
+      "name": "escalation-and-recovery",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Handle blocked work, bounded retries and escalation",
+      "output": "disposition record",
+      "required_dependencies": [
+        "SK-FND-002",
+        "SK-FND-003"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-FND-014",
+      "name": "technical-research",
+      "category": "foundational",
+      "domain": "FND",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Evaluate source credibility and alternatives",
+      "output": "research findings",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "id": "SK-PLN-001",
+      "name": "problem-definition",
+      "category": "specialized",
+      "domain": "PLN",
+      "stages": [
+        "S01"
+      ],
+      "gates": [
+        "G01"
+      ],
+      "objective": "Define problem, stakeholders and desired outcomes",
+      "output": "problem statement",
+      "required_dependencies": [
+        "SK-FND-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-PLN-002",
+      "name": "codebase-discovery",
+      "category": "specialized",
+      "domain": "PLN",
+      "stages": [
+        "S01"
+      ],
+      "gates": [
+        "G01"
+      ],
+      "objective": "Inspect structure, conventions and current behavior",
+      "output": "repository map",
+      "required_dependencies": [
+        "SK-FND-001",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-PLN-003",
+      "name": "feasibility-analysis",
+      "category": "specialized",
+      "domain": "PLN",
+      "stages": [
+        "S01"
+      ],
+      "gates": [
+        "G01"
+      ],
+      "objective": "Evaluate alternatives, resources and constraints",
+      "output": "feasibility report",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-014"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-PLN-004",
+      "name": "scope-definition",
+      "category": "specialized",
+      "domain": "PLN",
+      "stages": [
+        "S01"
+      ],
+      "gates": [
+        "G01"
+      ],
+      "objective": "Set increment boundaries and success measures",
+      "output": "scope baseline",
+      "required_dependencies": [
+        "SK-PLN-001",
+        "SK-FND-003"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-PLN-005",
+      "name": "delivery-planning",
+      "category": "specialized",
+      "domain": "PLN",
+      "stages": [
+        "S01"
+      ],
+      "gates": [
+        "G01"
+      ],
+      "objective": "Sequence work, dependencies and milestones",
+      "output": "delivery plan",
+      "required_dependencies": [
+        "SK-PLN-004",
+        "SK-FND-004"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-REQ-001",
+      "name": "requirements-elicitation",
+      "category": "specialized",
+      "domain": "REQ",
+      "stages": [
+        "S02"
+      ],
+      "gates": [
+        "G02"
+      ],
+      "objective": "Capture stakeholder needs and unresolved questions",
+      "output": "needs record",
+      "required_dependencies": [
+        "SK-FND-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-REQ-002",
+      "name": "requirements-analysis",
+      "category": "specialized",
+      "domain": "REQ",
+      "stages": [
+        "S02"
+      ],
+      "gates": [
+        "G02"
+      ],
+      "objective": "Resolve conflicts and specify functional behavior",
+      "output": "requirements baseline",
+      "required_dependencies": [
+        "SK-REQ-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-REQ-003",
+      "name": "acceptance-criteria",
+      "category": "specialized",
+      "domain": "REQ",
+      "stages": [
+        "S02"
+      ],
+      "gates": [
+        "G02"
+      ],
+      "objective": "Define measurable expected and failure behavior",
+      "output": "acceptance scenarios",
+      "required_dependencies": [
+        "SK-REQ-002"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-REQ-004",
+      "name": "nonfunctional-requirements",
+      "category": "specialized",
+      "domain": "REQ",
+      "stages": [
+        "S02"
+      ],
+      "gates": [
+        "G02"
+      ],
+      "objective": "Specify measurable quality, security and operational constraints",
+      "output": "quality requirements",
+      "required_dependencies": [
+        "SK-REQ-002",
+        "SK-FND-010"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-REQ-005",
+      "name": "requirements-validation",
+      "category": "specialized",
+      "domain": "REQ",
+      "stages": [
+        "S02"
+      ],
+      "gates": [
+        "G02"
+      ],
+      "objective": "Inspect consistency, feasibility and testability",
+      "output": "validation findings",
+      "required_dependencies": [
+        "SK-REQ-003",
+        "SK-REQ-004",
+        "SK-FND-005"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-001",
+      "name": "software-architecture",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Define boundaries, components and interactions",
+      "output": "architecture description",
+      "required_dependencies": [
+        "SK-FND-004"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-002",
+      "name": "technology-selection",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Compare stack choices against constraints",
+      "output": "trade-off report",
+      "required_dependencies": [
+        "SK-FND-014"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-003",
+      "name": "data-architecture",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Define ownership, storage and data flows",
+      "output": "data architecture",
+      "required_dependencies": [
+        "SK-ARC-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-004",
+      "name": "api-architecture",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Define integration boundaries and communication patterns",
+      "output": "interface architecture",
+      "required_dependencies": [
+        "SK-ARC-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-005",
+      "name": "threat-modeling",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Identify assets, threats and mitigations",
+      "output": "threat model",
+      "required_dependencies": [
+        "SK-FND-010",
+        "SK-ARC-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-006",
+      "name": "infrastructure-architecture",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Define hosting, network and runtime boundaries",
+      "output": "infrastructure design",
+      "required_dependencies": [
+        "SK-ARC-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-007",
+      "name": "architecture-decisions",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Record alternatives and rationale",
+      "output": "decision records",
+      "required_dependencies": [
+        "SK-FND-005"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-008",
+      "name": "architecture-review",
+      "category": "specialized",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Assess constraints, trade-offs and trust boundaries",
+      "output": "review findings",
+      "required_dependencies": [
+        "SK-ARC-001",
+        "SK-FND-002"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-001",
+      "name": "component-design",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Specify responsibilities, interfaces and failure behavior",
+      "output": "component specification",
+      "required_dependencies": [
+        "SK-FND-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-002",
+      "name": "api-contract-design",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Specify requests, responses, errors and compatibility",
+      "output": "API contract",
+      "required_dependencies": [
+        "SK-DSN-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-003",
+      "name": "database-schema-design",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Specify entities, integrity, indexes and migration risks",
+      "output": "schema design",
+      "required_dependencies": [
+        "SK-DSN-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-004",
+      "name": "algorithm-design",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Specify correctness, complexity and edge cases",
+      "output": "algorithm specification",
+      "required_dependencies": [
+        "SK-DSN-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-005",
+      "name": "ui-ux-design",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Specify flows, states and accessibility",
+      "output": "interaction design",
+      "required_dependencies": [
+        "SK-FND-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-006",
+      "name": "prototyping",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Test uncertain design assumptions in isolated experiments",
+      "output": "prototype evidence",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-007",
+      "name": "design-review",
+      "category": "specialized",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Check implementability, compatibility and testability",
+      "output": "design findings",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-001",
+      "name": "repository-setup",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Establish project structure and local development environment",
+      "output": "working baseline",
+      "required_dependencies": [
+        "SK-FND-007",
+        "SK-FND-011"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-002",
+      "name": "task-decomposition",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Translate scoped changes into bounded tasks",
+      "output": "implementation plan",
+      "required_dependencies": [
+        "SK-FND-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-003",
+      "name": "code-implementation",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Make scoped code changes consistent with existing design",
+      "output": "patch",
+      "required_dependencies": [
+        "SK-FND-007",
+        "SK-FND-006",
+        "SK-FND-010"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-004",
+      "name": "debugging",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Reproduce and isolate defects then verify fixes",
+      "output": "diagnosis and patch",
+      "required_dependencies": [
+        "SK-FND-002",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-005",
+      "name": "refactoring",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Improve structure while preserving specified behavior",
+      "output": "verified patch",
+      "required_dependencies": [
+        "SK-FND-007",
+        "SK-FND-002"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-006",
+      "name": "dependency-management",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Evaluate and safely update dependencies",
+      "output": "lockfile and risk findings",
+      "required_dependencies": [
+        "SK-FND-010",
+        "SK-FND-011"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-007",
+      "name": "code-review",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Inspect changes for correctness, security and maintainability",
+      "output": "review findings",
+      "required_dependencies": [
+        "SK-FND-002",
+        "SK-FND-007"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-008",
+      "name": "build-management",
+      "category": "specialized",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Execute reproducible build and record outcomes",
+      "output": "build artifacts and logs",
+      "required_dependencies": [
+        "SK-FND-006",
+        "SK-FND-011"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-001",
+      "name": "test-strategy",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Select risk-based test levels and coverage",
+      "output": "test plan",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-005"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-002",
+      "name": "test-case-design",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Derive positive, negative and boundary tests",
+      "output": "test cases",
+      "required_dependencies": [
+        "SK-FND-005"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-003",
+      "name": "unit-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Verify isolated behavior",
+      "output": "unit tests and results",
+      "required_dependencies": [
+        "SK-TST-002",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-004",
+      "name": "integration-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Verify component and external interface interactions",
+      "output": "integration results",
+      "required_dependencies": [
+        "SK-TST-002",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-005",
+      "name": "end-to-end-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Verify user workflows and system behavior",
+      "output": "E2E results",
+      "required_dependencies": [
+        "SK-TST-002",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-006",
+      "name": "regression-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Select and run checks for affected behavior",
+      "output": "regression evidence",
+      "required_dependencies": [
+        "SK-FND-005",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-007",
+      "name": "performance-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Measure workload-specific latency, capacity and resources",
+      "output": "performance report",
+      "required_dependencies": [
+        "SK-TST-001",
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-008",
+      "name": "security-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Assess authorized security controls and vulnerabilities",
+      "output": "security findings",
+      "required_dependencies": [
+        "SK-FND-010",
+        "SK-TST-001"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-009",
+      "name": "static-analysis",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Run appropriate non-executing checks",
+      "output": "analysis findings",
+      "required_dependencies": [
+        "SK-FND-006"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-010",
+      "name": "acceptance-testing",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Verify acceptance criteria against the increment",
+      "output": "acceptance evidence",
+      "required_dependencies": [
+        "SK-TST-002",
+        "SK-FND-002"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-011",
+      "name": "defect-triage",
+      "category": "specialized",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Classify defects and disposition risks",
+      "output": "defect register",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-002"
+      ],
+      "priority": "P1",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-001",
+      "name": "ci-cd-engineering",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Define build, test and delivery automation",
+      "output": "pipeline configuration",
+      "required_dependencies": [
+        "SK-FND-006",
+        "SK-FND-011"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-002",
+      "name": "artifact-packaging",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Package and identify deployable artifacts",
+      "output": "versioned release package",
+      "required_dependencies": [
+        "SK-IMP-008"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-003",
+      "name": "infrastructure-as-code",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Define and verify reproducible infrastructure changes",
+      "output": "infrastructure plan",
+      "required_dependencies": [
+        "SK-FND-003",
+        "SK-FND-011"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-004",
+      "name": "environment-management",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Validate environment configuration and isolation",
+      "output": "environment record",
+      "required_dependencies": [
+        "SK-FND-011",
+        "SK-FND-010"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-005",
+      "name": "database-migration",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Plan and verify data changes and recovery",
+      "output": "migration plan and evidence",
+      "required_dependencies": [
+        "SK-FND-003",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-006",
+      "name": "release-planning",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Verify readiness, approvals and artifact identity",
+      "output": "release record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-003"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-007",
+      "name": "rollback-planning",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Define recovery triggers and tested recovery path",
+      "output": "rollback plan",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-003"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-008",
+      "name": "deployment-execution",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Execute authorized release and verify target",
+      "output": "deployment record",
+      "required_dependencies": [
+        "SK-DEP-006",
+        "SK-DEP-007",
+        "SK-FND-006"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-009",
+      "name": "deployment-verification",
+      "category": "specialized",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Run smoke checks and verify operational handoff",
+      "output": "deployment evidence",
+      "required_dependencies": [
+        "SK-FND-002",
+        "SK-FND-006"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-001",
+      "name": "system-observability",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Define logs, metrics and traces",
+      "output": "instrumentation and dashboards",
+      "required_dependencies": [
+        "SK-FND-010",
+        "SK-FND-006"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-002",
+      "name": "health-monitoring",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Assess service indicators against objectives",
+      "output": "health report",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-003",
+      "name": "incident-response",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Triage and coordinate authorized containment and recovery",
+      "output": "incident record",
+      "required_dependencies": [
+        "SK-FND-003",
+        "SK-FND-013"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-004",
+      "name": "root-cause-analysis",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Analyze evidence and contributing causes",
+      "output": "corrective actions",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-005",
+      "name": "vulnerability-management",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Assess and prioritize security findings and remediation",
+      "output": "vulnerability register",
+      "required_dependencies": [
+        "SK-FND-010",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-006",
+      "name": "backup-and-recovery",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Verify backup integrity and restoration",
+      "output": "recovery evidence",
+      "required_dependencies": [
+        "SK-FND-003",
+        "SK-FND-006"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-007",
+      "name": "performance-optimization",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Measure bottlenecks and validate improvements",
+      "output": "optimization evidence",
+      "required_dependencies": [
+        "SK-FND-002",
+        "SK-FND-006"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-008",
+      "name": "operational-maintenance",
+      "category": "specialized",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Plan patches and routine maintenance",
+      "output": "maintenance record",
+      "required_dependencies": [
+        "SK-FND-004",
+        "SK-FND-011"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-001",
+      "name": "change-impact-analysis",
+      "category": "specialized",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Identify affected artifacts, interfaces and risks",
+      "output": "impact report",
+      "required_dependencies": [
+        "SK-FND-005",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-002",
+      "name": "outcome-evaluation",
+      "category": "specialized",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Compare actual outcomes against success measures",
+      "output": "outcome report",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-003",
+      "name": "technical-debt-assessment",
+      "category": "specialized",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Identify and prioritize maintainability liabilities",
+      "output": "debt register",
+      "required_dependencies": [
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-004",
+      "name": "feedback-analysis",
+      "category": "specialized",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Synthesize user and operational feedback",
+      "output": "prioritized findings",
+      "required_dependencies": [
+        "SK-FND-002"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-005",
+      "name": "modernization-planning",
+      "category": "specialized",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Evaluate replacement or incremental evolution",
+      "output": "modernization plan",
+      "required_dependencies": [
+        "SK-EVO-001",
+        "SK-FND-014"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-006",
+      "name": "software-decommissioning",
+      "category": "specialized",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Plan authorized retirement, transition and data handling",
+      "output": "retirement evidence",
+      "required_dependencies": [
+        "SK-EVO-001",
+        "SK-FND-003"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-PLN-900",
+      "name": "pln-stage-coordination",
+      "category": "stage",
+      "domain": "PLN",
+      "stages": [
+        "S01"
+      ],
+      "gates": [
+        "G01"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-REQ-900",
+      "name": "req-stage-coordination",
+      "category": "stage",
+      "domain": "REQ",
+      "stages": [
+        "S02"
+      ],
+      "gates": [
+        "G02"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ARC-900",
+      "name": "arc-stage-coordination",
+      "category": "stage",
+      "domain": "ARC",
+      "stages": [
+        "S03"
+      ],
+      "gates": [
+        "G03"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DSN-900",
+      "name": "dsn-stage-coordination",
+      "category": "stage",
+      "domain": "DSN",
+      "stages": [
+        "S04"
+      ],
+      "gates": [
+        "G04"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-IMP-900",
+      "name": "imp-stage-coordination",
+      "category": "stage",
+      "domain": "IMP",
+      "stages": [
+        "S05"
+      ],
+      "gates": [
+        "G05"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-TST-900",
+      "name": "tst-stage-coordination",
+      "category": "stage",
+      "domain": "TST",
+      "stages": [
+        "S06"
+      ],
+      "gates": [
+        "G06"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-DEP-900",
+      "name": "dep-stage-coordination",
+      "category": "stage",
+      "domain": "DEP",
+      "stages": [
+        "S07"
+      ],
+      "gates": [
+        "G07"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-OPS-900",
+      "name": "ops-stage-coordination",
+      "category": "stage",
+      "domain": "OPS",
+      "stages": [
+        "S08"
+      ],
+      "gates": [
+        "G08"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-EVO-900",
+      "name": "evo-stage-coordination",
+      "category": "stage",
+      "domain": "EVO",
+      "stages": [
+        "S09"
+      ],
+      "gates": [
+        "G09"
+      ],
+      "objective": "Select applicable stage activities and assess complete gate evidence",
+      "output": "stage execution and gate record",
+      "required_dependencies": [
+        "SK-FND-009",
+        "SK-FND-001",
+        "SK-FND-004"
+      ],
+      "priority": "P2",
+      "status": "planned"
+    },
+    {
+      "id": "SK-ORC-001",
+      "name": "sdlc-orchestration",
+      "category": "orchestrator",
+      "domain": "ORC",
+      "stages": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "objective": "Route authorized increments, coordinate stages and invalidate stale evidence",
+      "output": "lifecycle execution record",
+      "required_dependencies": [
+        "SK-PLN-900",
+        "SK-REQ-900",
+        "SK-ARC-900",
+        "SK-DSN-900",
+        "SK-IMP-900",
+        "SK-TST-900",
+        "SK-DEP-900",
+        "SK-OPS-900",
+        "SK-EVO-900"
+      ],
+      "priority": "P3",
+      "status": "planned"
+    }
+  ],
+  "dependency_order": [
+    "SK-FND-001",
+    "SK-FND-002",
+    "SK-FND-003",
+    "SK-FND-004",
+    "SK-FND-005",
+    "SK-FND-006",
+    "SK-FND-007",
+    "SK-FND-008",
+    "SK-FND-009",
+    "SK-FND-010",
+    "SK-FND-011",
+    "SK-FND-012",
+    "SK-FND-013",
+    "SK-FND-014",
+    "SK-PLN-001",
+    "SK-PLN-002",
+    "SK-PLN-003",
+    "SK-PLN-004",
+    "SK-PLN-005",
+    "SK-REQ-001",
+    "SK-REQ-002",
+    "SK-REQ-003",
+    "SK-REQ-004",
+    "SK-REQ-005",
+    "SK-ARC-001",
+    "SK-ARC-002",
+    "SK-ARC-003",
+    "SK-ARC-004",
+    "SK-ARC-005",
+    "SK-ARC-006",
+    "SK-ARC-007",
+    "SK-ARC-008",
+    "SK-DSN-001",
+    "SK-DSN-002",
+    "SK-DSN-003",
+    "SK-DSN-004",
+    "SK-DSN-005",
+    "SK-DSN-006",
+    "SK-DSN-007",
+    "SK-IMP-001",
+    "SK-IMP-002",
+    "SK-IMP-003",
+    "SK-IMP-004",
+    "SK-IMP-005",
+    "SK-IMP-006",
+    "SK-IMP-007",
+    "SK-IMP-008",
+    "SK-TST-001",
+    "SK-TST-002",
+    "SK-TST-003",
+    "SK-TST-004",
+    "SK-TST-005",
+    "SK-TST-006",
+    "SK-TST-007",
+    "SK-TST-008",
+    "SK-TST-009",
+    "SK-TST-010",
+    "SK-TST-011",
+    "SK-DEP-001",
+    "SK-DEP-002",
+    "SK-DEP-003",
+    "SK-DEP-004",
+    "SK-DEP-005",
+    "SK-DEP-006",
+    "SK-DEP-007",
+    "SK-DEP-008",
+    "SK-DEP-009",
+    "SK-OPS-001",
+    "SK-OPS-002",
+    "SK-OPS-003",
+    "SK-OPS-004",
+    "SK-OPS-005",
+    "SK-OPS-006",
+    "SK-OPS-007",
+    "SK-OPS-008",
+    "SK-EVO-001",
+    "SK-EVO-002",
+    "SK-EVO-003",
+    "SK-EVO-004",
+    "SK-EVO-005",
+    "SK-EVO-006",
+    "SK-PLN-900",
+    "SK-REQ-900",
+    "SK-ARC-900",
+    "SK-DSN-900",
+    "SK-IMP-900",
+    "SK-TST-900",
+    "SK-DEP-900",
+    "SK-OPS-900",
+    "SK-EVO-900",
+    "SK-ORC-001"
+  ]
+}

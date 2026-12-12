@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-IMP-007
+record_type: review_findings
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- finding_id: null
+  file: null
+  line: null
+  severity: null
+  consequence: null
+  evidence: null
+  recommendation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

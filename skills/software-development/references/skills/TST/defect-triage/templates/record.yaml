@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-TST-011
+record_type: defect_register
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- defect_id: null
+  affected_version: null
+  reproduction: null
+  severity: null
+  priority: null
+  owner: null
+  disposition: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

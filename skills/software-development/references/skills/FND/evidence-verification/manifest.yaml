@@ -1,0 +1,79 @@
+schema_version: 0.1.0
+id: SK-FND-002
+name: evidence-verification
+description: Verify engineering claims against scoped, current, attributable evidence;
+  use for test, build, review, deployment and handoff claims, not to grant authority
+  or certify an entire lifecycle gate.
+version: 0.1.0
+status: draft
+class: foundational
+owner: Skill library maintainer
+framework_version: 0.1.0
+stages:
+- S01
+- S02
+- S03
+- S04
+- S05
+- S06
+- S07
+- S08
+- S09
+gates:
+- G01
+- G02
+- G03
+- G04
+- G05
+- G06
+- G07
+- G08
+- G09
+profiles:
+- T1
+- T2
+- T3
+inputs:
+- name: claims
+  type: list
+  required: true
+  validation: Explicit criteria and scope; mandatory flags identified.
+- name: context_record
+  type: record
+  required: false
+  validation: Validate relevant baseline and authority.
+- name: prior_evidence
+  type: list
+  required: false
+  validation: Check provenance, scope and freshness.
+outputs:
+- name: evidence_register
+  type: record
+  required: true
+  acceptance: "EV-C01\u2013EV-C06; template or equivalent."
+- name: execution_record
+  type: record
+  required: true
+  acceptance: SKILL-SPEC-001 section 8.
+dependencies: []
+tools:
+- capability: authorized artifact and result inspection
+  required: false
+  side_effects: Read-only; required when material evidence needs inspection.
+- capability: authorized targeted verification execution
+  required: false
+  side_effects: May write caches or fixtures, consume resources or contact services;
+    assess first.
+authority:
+  scope: Authorized inspection and explicitly permitted verification; inline records
+    by default.
+  prohibited:
+  - Fabricated evidence
+  - Unauthorized mutation or access
+  - Secret disclosure
+  approval_triggers:
+  - Expanded access
+  - Sensitive transfer
+  - Destructive or costly checks outside authority
+evaluations:
+- evaluations/cases.yaml

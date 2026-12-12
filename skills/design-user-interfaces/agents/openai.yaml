@@ -1,0 +1,13 @@
+interface:
+  display_name: Design User Interfaces
+  short_description: Design usable interfaces around human perception and cognition
+  default_prompt: Use $design-user-interfaces to design or review this product interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

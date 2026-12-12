@@ -1,0 +1,14 @@
+interface:
+  display_name: AI Application Engineering
+  short_description: Build and evaluate AI application features
+  default_prompt: Use $ai-application-engineering to design and evaluate a read-only
+    assistant for my app.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

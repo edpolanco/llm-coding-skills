@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-DSN-004
+record_type: algorithm_specification
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- input_domain: null
+  invariant: null
+  pseudocode: null
+  time_complexity: null
+  space_complexity: null
+  edge_case: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

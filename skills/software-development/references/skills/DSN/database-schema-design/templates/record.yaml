@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DSN-003
+record_type: schema_design
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- entity: null
+  column: null
+  key: null
+  constraint: null
+  index: null
+  query: null
+  migration_step: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

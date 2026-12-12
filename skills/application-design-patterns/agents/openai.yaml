@@ -1,0 +1,14 @@
+interface:
+  display_name: Application Design Patterns
+  short_description: Choose and apply patterns within an application
+  default_prompt: Use $application-design-patterns to select a pattern for this code
+    change.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

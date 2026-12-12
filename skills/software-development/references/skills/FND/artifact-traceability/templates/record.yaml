@@ -1,0 +1,39 @@
+schema_version: 0.1.0
+skill_id: SK-FND-005
+record_type: traceability_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- artifact_id: null
+  version: null
+  location: null
+  owner: null
+  link_type: null
+  source_id: null
+  target_id: null
+  evidence_ref: null
+  freshness: null
+  gap: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F005-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F005-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F005-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F005-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

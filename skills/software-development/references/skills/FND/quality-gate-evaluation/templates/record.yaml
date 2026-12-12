@@ -1,0 +1,39 @@
+schema_version: 0.1.0
+skill_id: SK-FND-009
+record_type: gate_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- gate_id: null
+  scope_version: null
+  decision_owner: null
+  criterion_id: null
+  mandatory: null
+  applicability: null
+  evidence_refs: []
+  criterion_status: null
+  waiver_ref: null
+  gate_status: null
+  follow_up: null
+  limitations: []
+checks:
+- id: F009-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F009-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F009-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F009-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

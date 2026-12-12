@@ -1,0 +1,16 @@
+interface:
+  display_name: software development
+  short_description: Plan, design, implement, debug, test, review, secure, deploy,
+    maintain, and evolve software using a risk-tailored SDLC. Use for software engineering
+    tasks, repository changes, architecture, requirements, testing, release readiness,
+    incidents, and technical debt; select only the relevant supporting capabilities
+    and verify actual outcomes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

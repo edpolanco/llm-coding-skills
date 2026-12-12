@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DEP-008
+record_type: deployment_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- release_id: null
+  target: null
+  artifact_digest: null
+  step: null
+  actual_outcome: null
+  health: null
+  recovery_action: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

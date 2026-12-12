@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-OPS-003
+record_type: incident_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- incident_id: null
+  severity: null
+  timestamp: null
+  action: null
+  owner: null
+  service_state: null
+  follow_up: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

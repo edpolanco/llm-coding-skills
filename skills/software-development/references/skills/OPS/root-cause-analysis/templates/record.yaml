@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-OPS-004
+record_type: corrective_actions
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- event: null
+  time: null
+  evidence: null
+  hypothesis: null
+  causal_support: null
+  corrective_action: null
+  verification: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,24 @@
+schema_version: 0.1.0
+skill_id: SK-DEP-005
+record_type: migration_plan_and_evidence
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- database: null
+  source_schema: null
+  target_schema: null
+  step: null
+  lock_risk: null
+  backfill: null
+  validation: null
+  recovery: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

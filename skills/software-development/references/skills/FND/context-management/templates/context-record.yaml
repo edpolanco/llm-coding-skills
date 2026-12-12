@@ -1,0 +1,30 @@
+schema_version: '0.1.0'
+context_id: '<unique within project>'
+observed_at: '<actual timestamp or unknown>'
+state: partial # partial | ready
+scope:
+  objective: ''
+  deliverables: []
+  in_scope: []
+  out_of_scope: []
+  authority_refs: []
+  acceptance_conditions: []
+profile: {value: T1, provisional: true, rationale: ''}
+baseline:
+  applicability: unknown # applicable | not_applicable | unknown
+  root: null
+  revision: null
+  worktree: null
+  environment: null
+  inspected_paths: []
+  omitted_paths: []
+policies: [] # source, applicability, rule
+artifacts: [] # locator, version, relevance
+facts: [] # id, claim, certainty, evidence_refs
+# certainty: observed | reported | inferred | assumed | unknown | conflicting
+assumptions: [] # claim, rationale, impact, invalidation_condition
+risks: [] # finding, impact, next_action
+gaps: [] # id, question, blocking, impact, owner, next_action
+evidence: [] # id, source, locator, version, method, actual_outcome, observed_at
+refresh_triggers: []
+next_action: ''

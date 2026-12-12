@@ -1,0 +1,14 @@
+{
+  "cases": 730,
+  "checks": 2194,
+  "errors": [],
+  "expected_status_counts": {
+    "BLOCKED": 279,
+    "FAILED": 3,
+    "NOT_APPLICABLE": 91,
+    "SUCCESS": 199,
+    "context_dependent": 158
+  },
+  "passed": 2194,
+  "skills": 91
+}

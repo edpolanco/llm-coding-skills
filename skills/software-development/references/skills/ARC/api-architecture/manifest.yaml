@@ -1,0 +1,61 @@
+schema_version: 0.1.0
+id: SK-ARC-004
+name: api-architecture
+description: Define integration boundaries and communication patterns. Use for api
+  architecture within an authorized software development increment; not a grant of
+  access or approval.
+version: 0.1.0
+status: draft
+class: specialized
+owner: Skill library maintainer
+framework_version: 0.1.0
+stages:
+- S03
+gates:
+- G03
+profiles:
+- T1
+- T2
+- T3
+inputs:
+- name: task_context
+  type: record
+  required: true
+  validation: architecture, consumer needs, integration constraints; current scope,
+    source and authority.
+- name: dependency_records
+  type: list
+  required: true
+  validation: Applicable dependency outputs current and version-compatible.
+outputs:
+- name: interface_architecture
+  type: record
+  required: true
+  acceptance: ARC-004-C01 through C04; actual deliverable referenced where applicable.
+- name: execution_record
+  type: record
+  required: true
+  acceptance: SKILL-SPEC-001 section 8
+dependencies:
+- id: SK-ARC-001
+  version: 0.1.0
+  required: true
+tools:
+- capability: authorized domain inspection and verification
+  required: false
+  side_effects: Determine command, target, writes, network, cost and data exposure
+    before invocation.
+authority:
+  scope: Authorized increment only; no implied production access.
+  prohibited:
+  - Fabricated evidence
+  - Unauthorized mutation or transfer
+  - Secret disclosure
+  - Discarding unrelated work
+  approval_triggers:
+  - Expanded scope
+  - Production or irreversible action
+  - Sensitive transfer
+  - Unexpected cost
+evaluations:
+- evaluations/cases.yaml

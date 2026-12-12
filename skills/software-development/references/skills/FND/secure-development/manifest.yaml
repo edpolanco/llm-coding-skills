@@ -1,0 +1,78 @@
+schema_version: 0.1.0
+id: SK-FND-010
+name: secure-development
+description: Apply security, privacy and secret-handling controls. Use when designing,
+  implementing or reviewing software with security or privacy implications. Does not
+  perform unauthorized penetration testing or certify absolute security.
+version: 0.1.0
+status: draft
+class: foundational
+owner: Skill library maintainer
+framework_version: 0.1.0
+stages:
+- S01
+- S02
+- S03
+- S04
+- S05
+- S06
+- S07
+- S08
+- S09
+gates:
+- G01
+- G02
+- G03
+- G04
+- G05
+- G06
+- G07
+- G08
+- G09
+profiles:
+- T1
+- T2
+- T3
+inputs:
+- name: system_scope_and_data_flows
+  type: record
+  required: true
+  validation: Current scoped input, source, authority and baseline identified.
+- name: dependency_records
+  type: list
+  required: true
+  validation: Required skill versions and applicable outputs verified.
+outputs:
+- name: control_findings
+  type: record
+  required: true
+  acceptance: F010-C01 through F010-C04; template or equivalent.
+- name: execution_record
+  type: record
+  required: true
+  acceptance: SKILL-SPEC-001 section 8.
+dependencies:
+- id: SK-FND-003
+  version: 0.1.0
+  required: true
+- id: SK-FND-004
+  version: 0.1.0
+  required: true
+tools:
+- capability: authorized inspection and targeted verification
+  required: false
+  side_effects: Inspection is preferred; checks may write temporary artifacts or contact
+    services; inspect and authorize first.
+authority:
+  scope: Authorized task and targets only; records inline unless writes authorized.
+  prohibited:
+  - Fabricated evidence or authority
+  - Unauthorized mutation or transfer
+  - Secret disclosure
+  - Discarding unrelated work
+  approval_triggers:
+  - Expanded scope or access
+  - Production mutation or irreversible operation
+  - Sensitive transfer or unexpected cost
+evaluations:
+- evaluations/cases.yaml

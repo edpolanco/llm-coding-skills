@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-TST-007
+record_type: performance_report
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- workload: null
+  environment: null
+  metric: null
+  threshold: null
+  observed: null
+  trial: null
+  stop_reason: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-PLN-003
+record_type: feasibility_report
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- alternative: null
+  constraint: null
+  resource_range: null
+  assumption: null
+  experiment: null
+  decision_condition: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

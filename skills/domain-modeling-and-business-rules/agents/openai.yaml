@@ -1,0 +1,14 @@
+interface:
+  display_name: Domain Modeling and Business Rules
+  short_description: Turn business rules into testable domain models
+  default_prompt: Use $domain-modeling-and-business-rules to model assignment and
+    handoff rules for my application.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

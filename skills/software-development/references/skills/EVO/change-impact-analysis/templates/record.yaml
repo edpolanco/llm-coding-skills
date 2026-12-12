@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-EVO-001
+record_type: impact_report
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- change: null
+  affected_artifact: null
+  dependency_path: null
+  impact: null
+  invalidated_evidence: null
+  revalidation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

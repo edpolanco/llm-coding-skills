@@ -1,0 +1,5 @@
+# Software Development master skill — packaging revision 0.2.1
+
+Upload the ZIP as one skill if your ChatGPT workspace permits skill uploads. Only the root SKILL.md is a discoverable entry point. All 91 original procedures are supporting resources under references/skills; their SKILL.md filenames were changed to procedure.md to avoid nested skill discovery. The original framework, manifests, templates, evaluation definitions and offline harness are retained under references/; internal filename references and the harness were adapted. The source framework remains version 0.2.0 and individual capabilities remain draft v0.1.0. No native installation or model certification has been performed.
+
+For offline validation, from references/ run `python evaluation/harness/evaluate.py validate`, `python -m unittest discover -s tests -v`, and `python evaluation/pilots/run_pilots.py` after provisioning PyYAML in an isolated environment. These are optional maintenance tools, not activation steps. See release status for limitations.

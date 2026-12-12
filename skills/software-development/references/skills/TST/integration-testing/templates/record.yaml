@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-TST-004
+record_type: integration_results
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- interface: null
+  dependency_version: null
+  fixture: null
+  scenario: null
+  outcome: null
+  cleanup: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

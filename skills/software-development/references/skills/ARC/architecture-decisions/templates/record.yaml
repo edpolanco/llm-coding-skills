@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-ARC-007
+record_type: decision_records
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- adr_id: null
+  status: null
+  context: null
+  alternatives: null
+  decision: null
+  consequences: null
+  supersedes: null
+  evidence_refs: []
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,39 @@
+schema_version: 0.1.0
+skill_id: SK-FND-007
+record_type: change_baseline
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- repository: null
+  revision: null
+  branch: null
+  baseline_staged: null
+  baseline_unstaged: null
+  baseline_untracked: null
+  intended_paths: null
+  final_diff: null
+  unexpected_changes: null
+  commit_ref: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F007-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F007-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F007-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F007-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

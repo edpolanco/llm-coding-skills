@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-TST-006
+record_type: regression_evidence
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- change: null
+  affected_behavior: null
+  test_selection: null
+  baseline_result: null
+  current_result: null
+  gap: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DEP-001
+record_type: pipeline_configuration
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- trigger: null
+  job: null
+  permission: null
+  command: null
+  artifact: null
+  approval: null
+  validation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

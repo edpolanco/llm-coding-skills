@@ -1,0 +1,75 @@
+schema_version: 0.1.0
+id: SK-FND-001
+name: context-management
+description: Establish, verify and refresh task and repository context before software
+  engineering work or handoff; use for new tasks, changed scope and stale evidence,
+  not as authorization to modify software.
+version: 0.1.0
+status: draft
+class: foundational
+owner: Skill library maintainer
+framework_version: 0.1.0
+stages:
+- S01
+- S02
+- S03
+- S04
+- S05
+- S06
+- S07
+- S08
+- S09
+gates:
+- G01
+- G02
+- G03
+- G04
+- G05
+- G06
+- G07
+- G08
+- G09
+profiles:
+- T1
+- T2
+- T3
+inputs:
+- name: task
+  type: text
+  required: true
+  validation: Authorized objective is available; material ambiguity is recorded.
+- name: workspace
+  type: artifact reference
+  required: false
+  validation: Required when repository facts materially affect next increment.
+- name: prior_context
+  type: record
+  required: false
+  validation: Check scope and freshness before reuse.
+outputs:
+- name: context_record
+  type: record
+  required: true
+  acceptance: C01–C06; template or equivalent.
+- name: execution_record
+  type: record
+  required: true
+  acceptance: SKILL-SPEC-001 section 8.
+dependencies: []
+tools:
+- capability: read-only repository inspection
+  required: false
+  side_effects: No intended mutation; needed when repository context is material.
+authority:
+  scope: Authorized read-only discovery; return records inline unless write destination
+    authorized.
+  prohibited:
+  - Unauthorized reads or mutations
+  - Secret disclosure
+  - Fabricated evidence
+  approval_triggers:
+  - Expanded access
+  - Sensitive transfer
+  - Actions outside delegated authority
+evaluations:
+- evaluations/cases.yaml

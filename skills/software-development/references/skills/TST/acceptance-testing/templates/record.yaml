@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-TST-010
+record_type: acceptance_evidence
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- criterion_id: null
+  scenario: null
+  artifact: null
+  expected: null
+  actual: null
+  disposition: null
+  approval: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

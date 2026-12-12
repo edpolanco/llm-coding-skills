@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-IMP-002
+record_type: implementation_plan
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- task_id: null
+  requirement: null
+  affected_area: null
+  depends_on: null
+  acceptance: null
+  blocker: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-TST-008
+record_type: security_findings
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- control: null
+  target: null
+  test_case: null
+  observed: null
+  severity: null
+  evidence: null
+  remediation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

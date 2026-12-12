@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DSN-002
+record_type: api_contract
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- operation: null
+  request_schema: null
+  response_schema: null
+  error: null
+  auth: null
+  idempotency: null
+  version: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

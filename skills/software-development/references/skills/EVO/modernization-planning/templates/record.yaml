@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-EVO-005
+record_type: modernization_plan
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- option: null
+  target_state: null
+  transition_slice: null
+  compatibility: null
+  risk: null
+  milestone: null
+  owner: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

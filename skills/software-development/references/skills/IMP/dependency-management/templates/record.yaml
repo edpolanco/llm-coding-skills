@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-IMP-006
+record_type: lockfile_and_risk_findings
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- package: null
+  old_version: null
+  new_version: null
+  reason: null
+  license: null
+  lockfile_diff: null
+  test: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

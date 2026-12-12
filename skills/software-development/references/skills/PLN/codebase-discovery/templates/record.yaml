@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-PLN-002
+record_type: repository_map
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- path: null
+  symbol: null
+  responsibility: null
+  dependency: null
+  test_command: null
+  evidence: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

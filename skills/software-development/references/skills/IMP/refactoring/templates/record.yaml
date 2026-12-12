@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-IMP-005
+record_type: verified_patch
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- target: null
+  structural_issue: null
+  transformation: null
+  baseline_test: null
+  after_test: null
+  behavior_delta: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

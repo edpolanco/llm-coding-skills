@@ -1,0 +1,40 @@
+schema_version: 0.1.0
+skill_id: SK-FND-011
+record_type: configuration_baseline
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- environment: null
+  revision: null
+  dirty_state: null
+  toolchain: null
+  lockfile_ref: null
+  config_source: null
+  precedence: null
+  secret_ref: null
+  artifact_digest: null
+  drift: null
+  reproducibility_evidence: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F011-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F011-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F011-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F011-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

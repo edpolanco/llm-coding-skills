@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-TST-005
+record_type: e2e_results
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- journey: null
+  artifact_version: null
+  environment: null
+  step: null
+  assertion: null
+  result: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

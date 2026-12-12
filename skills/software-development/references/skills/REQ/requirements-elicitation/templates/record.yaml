@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-REQ-001
+record_type: needs_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- need_id: null
+  source: null
+  actor: null
+  scenario: null
+  priority: null
+  open_question: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-ARC-005
+record_type: threat_model
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- asset: null
+  flow: null
+  threat: null
+  precondition: null
+  mitigation: null
+  test: null
+  residual_risk: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

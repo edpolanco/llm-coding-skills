@@ -1,0 +1,41 @@
+schema_version: 0.1.0
+skill_id: SK-FND-004
+record_type: risk_register
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- risk_id: null
+  cause: null
+  event: null
+  consequence: null
+  likelihood: null
+  impact: null
+  evidence: null
+  mitigation: null
+  owner: null
+  residual_risk: null
+  profile: null
+  acceptance_ref: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F004-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F004-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F004-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F004-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

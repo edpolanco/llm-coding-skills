@@ -1,0 +1,40 @@
+schema_version: 0.1.0
+skill_id: SK-FND-012
+record_type: change_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- change_id: null
+  requester: null
+  baseline_version: null
+  delta: null
+  rationale: null
+  affected_artifacts: null
+  risk_profile: null
+  decision: null
+  approval_ref: null
+  invalidated_evidence: null
+  revalidation_plan: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F012-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F012-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F012-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F012-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

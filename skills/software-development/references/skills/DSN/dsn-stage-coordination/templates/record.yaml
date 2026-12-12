@@ -1,0 +1,24 @@
+schema_version: 0.1.0
+skill_id: SK-DSN-900
+record_type: stage_execution_and_gate_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- activity_id: null
+  selection_reason: null
+  dependency_status: null
+  output_ref: null
+  gate_criterion: null
+  evidence: null
+  gate_disposition: null
+  next_action: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

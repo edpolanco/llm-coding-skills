@@ -1,0 +1,14 @@
+interface:
+  display_name: Identity, Authorization, and Tenant Isolation
+  short_description: Design and verify access and tenant boundaries
+  default_prompt: Use $identity-authorization-and-tenant-isolation to design a permission
+    matrix and verify tenant isolation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

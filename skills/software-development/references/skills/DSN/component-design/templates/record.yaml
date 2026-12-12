@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-DSN-001
+record_type: component_specification
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- component: null
+  interface: null
+  invariant: null
+  state_transition: null
+  error_behavior: null
+  test_obligation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

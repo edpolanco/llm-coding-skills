@@ -1,0 +1,22 @@
+schema_version: 0.1.0
+skill_id: SK-ARC-001
+record_type: architecture_description
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- component: null
+  boundary: null
+  interaction: null
+  requirement: null
+  tradeoff: null
+  validation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-EVO-003
+record_type: debt_register
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- debt_id: null
+  location: null
+  evidence: null
+  impact: null
+  effort_range: null
+  priority: null
+  remediation: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

@@ -1,0 +1,39 @@
+schema_version: 0.1.0
+skill_id: SK-FND-003
+record_type: authority_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- action_id: null
+  target: null
+  environment: null
+  effect: null
+  data_class: null
+  authority_source: null
+  decision: null
+  approval_ref: null
+  expiry: null
+  recovery: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F003-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F003-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F003-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F003-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

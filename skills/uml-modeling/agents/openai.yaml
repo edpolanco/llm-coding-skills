@@ -1,0 +1,13 @@
+interface:
+  display_name: UML Modeling
+  short_description: Choose and create useful UML models
+  default_prompt: Use $uml-modeling to model this system with appropriate UML diagrams.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

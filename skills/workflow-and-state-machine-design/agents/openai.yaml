@@ -1,0 +1,14 @@
+interface:
+  display_name: Workflow and State Machine Design
+  short_description: Design and verify durable business workflows
+  default_prompt: Use $workflow-and-state-machine-design to design a task handoff
+    workflow and test its failure paths.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

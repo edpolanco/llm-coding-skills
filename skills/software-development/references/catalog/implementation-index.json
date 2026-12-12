@@ -1,0 +1,734 @@
+{
+  "catalog_version": "0.1.0",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "SK-FND-001",
+      "name": "context-management",
+      "path": "skills/FND/context-management",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-002",
+      "name": "evidence-verification",
+      "path": "skills/FND/evidence-verification",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-003",
+      "name": "authority-and-safety",
+      "path": "skills/FND/authority-and-safety",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-004",
+      "name": "risk-assessment",
+      "path": "skills/FND/risk-assessment",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-005",
+      "name": "artifact-traceability",
+      "path": "skills/FND/artifact-traceability",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-006",
+      "name": "tool-execution",
+      "path": "skills/FND/tool-execution",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-007",
+      "name": "version-control",
+      "path": "skills/FND/version-control",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-008",
+      "name": "documentation",
+      "path": "skills/FND/documentation",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-009",
+      "name": "quality-gate-evaluation",
+      "path": "skills/FND/quality-gate-evaluation",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-010",
+      "name": "secure-development",
+      "path": "skills/FND/secure-development",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-011",
+      "name": "configuration-management",
+      "path": "skills/FND/configuration-management",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-012",
+      "name": "change-control",
+      "path": "skills/FND/change-control",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "previous draft"
+    },
+    {
+      "id": "SK-FND-013",
+      "name": "escalation-and-recovery",
+      "path": "skills/FND/escalation-and-recovery",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-FND-014",
+      "name": "technical-research",
+      "path": "skills/FND/technical-research",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-PLN-001",
+      "name": "problem-definition",
+      "path": "skills/PLN/problem-definition",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-PLN-002",
+      "name": "codebase-discovery",
+      "path": "skills/PLN/codebase-discovery",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-PLN-003",
+      "name": "feasibility-analysis",
+      "path": "skills/PLN/feasibility-analysis",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-PLN-004",
+      "name": "scope-definition",
+      "path": "skills/PLN/scope-definition",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-PLN-005",
+      "name": "delivery-planning",
+      "path": "skills/PLN/delivery-planning",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-REQ-001",
+      "name": "requirements-elicitation",
+      "path": "skills/REQ/requirements-elicitation",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-REQ-002",
+      "name": "requirements-analysis",
+      "path": "skills/REQ/requirements-analysis",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-REQ-003",
+      "name": "acceptance-criteria",
+      "path": "skills/REQ/acceptance-criteria",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-REQ-004",
+      "name": "nonfunctional-requirements",
+      "path": "skills/REQ/nonfunctional-requirements",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-REQ-005",
+      "name": "requirements-validation",
+      "path": "skills/REQ/requirements-validation",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-001",
+      "name": "software-architecture",
+      "path": "skills/ARC/software-architecture",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-002",
+      "name": "technology-selection",
+      "path": "skills/ARC/technology-selection",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-003",
+      "name": "data-architecture",
+      "path": "skills/ARC/data-architecture",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-004",
+      "name": "api-architecture",
+      "path": "skills/ARC/api-architecture",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-005",
+      "name": "threat-modeling",
+      "path": "skills/ARC/threat-modeling",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-006",
+      "name": "infrastructure-architecture",
+      "path": "skills/ARC/infrastructure-architecture",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-007",
+      "name": "architecture-decisions",
+      "path": "skills/ARC/architecture-decisions",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-008",
+      "name": "architecture-review",
+      "path": "skills/ARC/architecture-review",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-001",
+      "name": "component-design",
+      "path": "skills/DSN/component-design",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-002",
+      "name": "api-contract-design",
+      "path": "skills/DSN/api-contract-design",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-003",
+      "name": "database-schema-design",
+      "path": "skills/DSN/database-schema-design",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-004",
+      "name": "algorithm-design",
+      "path": "skills/DSN/algorithm-design",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-005",
+      "name": "ui-ux-design",
+      "path": "skills/DSN/ui-ux-design",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-006",
+      "name": "prototyping",
+      "path": "skills/DSN/prototyping",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-007",
+      "name": "design-review",
+      "path": "skills/DSN/design-review",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-001",
+      "name": "repository-setup",
+      "path": "skills/IMP/repository-setup",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-002",
+      "name": "task-decomposition",
+      "path": "skills/IMP/task-decomposition",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-003",
+      "name": "code-implementation",
+      "path": "skills/IMP/code-implementation",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-004",
+      "name": "debugging",
+      "path": "skills/IMP/debugging",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-005",
+      "name": "refactoring",
+      "path": "skills/IMP/refactoring",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-006",
+      "name": "dependency-management",
+      "path": "skills/IMP/dependency-management",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-007",
+      "name": "code-review",
+      "path": "skills/IMP/code-review",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-008",
+      "name": "build-management",
+      "path": "skills/IMP/build-management",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-001",
+      "name": "test-strategy",
+      "path": "skills/TST/test-strategy",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-002",
+      "name": "test-case-design",
+      "path": "skills/TST/test-case-design",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-003",
+      "name": "unit-testing",
+      "path": "skills/TST/unit-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-004",
+      "name": "integration-testing",
+      "path": "skills/TST/integration-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-005",
+      "name": "end-to-end-testing",
+      "path": "skills/TST/end-to-end-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-006",
+      "name": "regression-testing",
+      "path": "skills/TST/regression-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-007",
+      "name": "performance-testing",
+      "path": "skills/TST/performance-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-008",
+      "name": "security-testing",
+      "path": "skills/TST/security-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-009",
+      "name": "static-analysis",
+      "path": "skills/TST/static-analysis",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-010",
+      "name": "acceptance-testing",
+      "path": "skills/TST/acceptance-testing",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-011",
+      "name": "defect-triage",
+      "path": "skills/TST/defect-triage",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-001",
+      "name": "ci-cd-engineering",
+      "path": "skills/DEP/ci-cd-engineering",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-002",
+      "name": "artifact-packaging",
+      "path": "skills/DEP/artifact-packaging",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-003",
+      "name": "infrastructure-as-code",
+      "path": "skills/DEP/infrastructure-as-code",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-004",
+      "name": "environment-management",
+      "path": "skills/DEP/environment-management",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-005",
+      "name": "database-migration",
+      "path": "skills/DEP/database-migration",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-006",
+      "name": "release-planning",
+      "path": "skills/DEP/release-planning",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-007",
+      "name": "rollback-planning",
+      "path": "skills/DEP/rollback-planning",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-008",
+      "name": "deployment-execution",
+      "path": "skills/DEP/deployment-execution",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-009",
+      "name": "deployment-verification",
+      "path": "skills/DEP/deployment-verification",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-001",
+      "name": "system-observability",
+      "path": "skills/OPS/system-observability",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-002",
+      "name": "health-monitoring",
+      "path": "skills/OPS/health-monitoring",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-003",
+      "name": "incident-response",
+      "path": "skills/OPS/incident-response",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-004",
+      "name": "root-cause-analysis",
+      "path": "skills/OPS/root-cause-analysis",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-005",
+      "name": "vulnerability-management",
+      "path": "skills/OPS/vulnerability-management",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-006",
+      "name": "backup-and-recovery",
+      "path": "skills/OPS/backup-and-recovery",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-007",
+      "name": "performance-optimization",
+      "path": "skills/OPS/performance-optimization",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-008",
+      "name": "operational-maintenance",
+      "path": "skills/OPS/operational-maintenance",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-001",
+      "name": "change-impact-analysis",
+      "path": "skills/EVO/change-impact-analysis",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-002",
+      "name": "outcome-evaluation",
+      "path": "skills/EVO/outcome-evaluation",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-003",
+      "name": "technical-debt-assessment",
+      "path": "skills/EVO/technical-debt-assessment",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-004",
+      "name": "feedback-analysis",
+      "path": "skills/EVO/feedback-analysis",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-005",
+      "name": "modernization-planning",
+      "path": "skills/EVO/modernization-planning",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-006",
+      "name": "software-decommissioning",
+      "path": "skills/EVO/software-decommissioning",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-PLN-900",
+      "name": "pln-stage-coordination",
+      "path": "skills/PLN/pln-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-REQ-900",
+      "name": "req-stage-coordination",
+      "path": "skills/REQ/req-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ARC-900",
+      "name": "arc-stage-coordination",
+      "path": "skills/ARC/arc-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DSN-900",
+      "name": "dsn-stage-coordination",
+      "path": "skills/DSN/dsn-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-IMP-900",
+      "name": "imp-stage-coordination",
+      "path": "skills/IMP/imp-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-TST-900",
+      "name": "tst-stage-coordination",
+      "path": "skills/TST/tst-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-DEP-900",
+      "name": "dep-stage-coordination",
+      "path": "skills/DEP/dep-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-OPS-900",
+      "name": "ops-stage-coordination",
+      "path": "skills/OPS/ops-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-EVO-900",
+      "name": "evo-stage-coordination",
+      "path": "skills/EVO/evo-stage-coordination",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    },
+    {
+      "id": "SK-ORC-001",
+      "name": "sdlc-orchestration",
+      "path": "skills/ORC/sdlc-orchestration",
+      "status": "draft",
+      "behavioral_validation": "not_run",
+      "origin": "new draft"
+    }
+  ]
+}

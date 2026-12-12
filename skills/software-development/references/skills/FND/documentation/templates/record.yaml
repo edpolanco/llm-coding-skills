@@ -1,0 +1,39 @@
+schema_version: 0.1.0
+skill_id: SK-FND-008
+record_type: reviewed_artifact
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- document_id: null
+  audience: null
+  version: null
+  source_refs: null
+  claims: null
+  example_checks: null
+  link_checks: null
+  review_findings: null
+  approval_ref: null
+  artifact_ref: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F008-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F008-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F008-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F008-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

@@ -1,0 +1,41 @@
+schema_version: 0.1.0
+skill_id: SK-FND-006
+record_type: command_and_outcome_log
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- tool: null
+  version: null
+  arguments_redacted: null
+  cwd: null
+  target: null
+  authority_ref: null
+  side_effects: null
+  timeout: null
+  exit_status: null
+  outcome: null
+  artifact_refs: null
+  postcondition: null
+  evidence_refs: []
+  limitations: []
+checks:
+- id: F006-C01
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F006-C02
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F006-C03
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+- id: F006-C04
+  outcome: NOT_RUN
+  evidence: []
+  reason: not evaluated
+blockers: []
+next_action: null

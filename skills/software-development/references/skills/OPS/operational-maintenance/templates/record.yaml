@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-OPS-008
+record_type: maintenance_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- asset: null
+  old_version: null
+  target_version: null
+  window: null
+  risk: null
+  recovery: null
+  verification: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

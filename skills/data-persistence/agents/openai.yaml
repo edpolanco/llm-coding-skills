@@ -1,0 +1,14 @@
+interface:
+  display_name: Data Persistence
+  short_description: Choose and implement data storage
+  default_prompt: Use $data-persistence to choose persistence for this application
+    and set model-specific design rules.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

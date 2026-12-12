@@ -1,0 +1,21 @@
+schema_version: 0.1.0
+skill_id: SK-FND-013
+record_type: disposition_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- failure_class: null
+  attempt_history: null
+  recovery_options: null
+  stop_condition: null
+  owner: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

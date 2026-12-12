@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-IMP-004
+record_type: diagnosis_and_patch
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- reproduction: null
+  hypothesis: null
+  experiment: null
+  observed_result: null
+  root_cause: null
+  fix: null
+  test: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

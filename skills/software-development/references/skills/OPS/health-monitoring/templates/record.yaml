@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-OPS-002
+record_type: health_report
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- service: null
+  window: null
+  signal: null
+  objective: null
+  observed: null
+  freshness: null
+  disposition: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

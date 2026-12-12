@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-EVO-006
+record_type: retirement_evidence
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- asset: null
+  consumer: null
+  transition: null
+  retention: null
+  approval: null
+  shutdown_step: null
+  closure_evidence: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

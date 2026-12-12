@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-EVO-002
+record_type: outcome_report
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- metric: null
+  baseline: null
+  current: null
+  period: null
+  confounder: null
+  conclusion: null
+  follow_up: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

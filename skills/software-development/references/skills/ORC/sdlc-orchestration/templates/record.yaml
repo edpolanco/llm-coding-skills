@@ -1,0 +1,25 @@
+schema_version: 0.1.0
+skill_id: SK-ORC-001
+record_type: lifecycle_execution_record
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- increment_id: null
+  profile: null
+  selected_stage: null
+  skill_id: null
+  dependency_state: null
+  artifact_ref: null
+  gate_status: null
+  invalidated_evidence: null
+  next_action: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null

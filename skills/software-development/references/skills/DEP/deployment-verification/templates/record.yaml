@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+skill_id: SK-DEP-009
+record_type: deployment_evidence
+scope: null
+baseline_version: null
+profile: null
+source_refs: []
+items:
+- target: null
+  expected_digest: null
+  observed_digest: null
+  smoke_check: null
+  health_metric: null
+  threshold: null
+  handoff: null
+  evidence_refs: []
+  status: null
+artifact_refs: []
+assumptions: []
+risks: []
+blockers: []
+approvals: []
+next_action: null
