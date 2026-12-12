@@ -48,4 +48,4 @@ Open an issue for a missing workflow, unclear instruction, or reproducible failu
 
 ## License
 
-The repository is public. A reuse license has yet to be selected.
+The skills are available under the [MIT License](LICENSE). Anyone may use, modify, and redistribute them free of charge, including for commercial purposes, as long as copies or substantial portions retain the copyright and license notices.
